@@ -1,3 +1,8 @@
+node_modules
+lib
+lib-esm
+_bundles
+
 ### Linux template
 *~
 
@@ -180,3 +185,4 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+config.bat
