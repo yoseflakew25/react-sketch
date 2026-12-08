@@ -26,7 +26,7 @@
   ],
   "license": "MIT",
   "scripts": {
-    "start": "node init && wsrun start",
+    "start": "wsrun start",
     "lint": "eslint --fix ./packages/**/src",
     "format": "prettier --write \"./**\""
   },
