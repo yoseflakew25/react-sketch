@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Sketch Component Showcase",
   "scripts": {
-    "start": "node init && webpack serve --mode development --open"
+    "start": "webpack serve --mode development --open"
   },
   "devDependencies": {
     "@material-ui/types": "^5.1.0",

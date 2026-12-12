@@ -24,9 +24,9 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build:typescript": "node init && tsc && webpack --mode production",
-    "build": "node init && webpack --mode production",
-    "start": "node init && webpack --mode development --watch"
+    "build:typescript": "tsc && webpack --mode production",
+    "build": "webpack --mode production",
+    "start": "webpack --mode development --watch"
   },
   "dependencies": {
     "csstype": "^3.0.7",
